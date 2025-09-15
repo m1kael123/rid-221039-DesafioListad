@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Board de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="board">
+
+    <header>
+      <h1>Board de tarefas</h1>
+    </header>
+
+    <form id="taskForm" class="form">
+      <div class="field">
+        <label for="taskName" class="sr-only">Nome da tarefa</label>
+        <input type="text" id="taskName" placeholder="Nome da tarefa" />
+      </div>
+
+      <div class="field">
+        <label for="taskTag" class="sr-only">Etiqueta</label>
+        <input type="text" id="taskTag" placeholder="Etiqueta" />
+      </div>
+
+      <button type="submit" id="addTask" aria-label="Adicionar tarefa">+</button>
+    </form>
+
+    <ul id="taskList"></ul>
+
+    <footer class="footer">
+      <p aria-live="polite">
+        <span id="doneCount">0</span> tarefa(s) concluída(s)
+      </p>
+    </footer>
+
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
